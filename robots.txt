@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yarthorn.github.io/sitemap.xml
