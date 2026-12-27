@@ -10,9 +10,9 @@
     d.querySelectorAll(".lg a").forEach(function(a){a.addEventListener("click",function(){localStorage.setItem("lang",a.lang)})});
   }catch(e){}
   // система: нужная кнопка первой
-  var android=/Android/.test(u),win=/Windows/.test(u),apple=/iPhone|iPad|Macintosh/.test(u),linux=!android&&/Linux|X11/.test(u);
+  var win=/Windows/.test(u),apple=/iPhone|iPad|Macintosh/.test(u);
   if(win){d.querySelectorAll(".get").forEach(function(g){var a=g.children[0],b=g.children[1];g.insertBefore(b,a);a.className="btn alt";b.className="btn main"})}
-  var n=d.querySelector(".note");if(apple)n.textContent=n.dataset.apple;else if(linux)n.textContent=n.dataset.linux;
+  var n=d.querySelector("[data-apple]");if(apple)n.textContent=n.dataset.apple;
   // адрес: серверы меняются один круг и останавливаются
   var dom=d.querySelector(".dom"),list=dom.dataset.list.split(" "),i=0;
   if(!matchMedia("(prefers-reduced-motion:reduce)").matches){

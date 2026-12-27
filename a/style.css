@@ -28,7 +28,7 @@ h1{font-size:clamp(1.5rem,2.8vw,2.125rem);line-height:1.2;font-weight:500;letter
 .btn{display:block;text-decoration:none;border-radius:18px;padding:15px 24px 14px;min-width:270px;font-weight:650;font-size:1.1875rem;line-height:1.3;border:2px solid #fff}
 .btn small{display:block;font-weight:400;font-size:.9375rem}
 .btn.main{background:#fff;color:var(--deep)}.btn.main:hover{background:var(--sky);border-color:var(--sky)}.btn.alt:hover{background:rgba(255,255,255,.14)}
-.note{margin-top:18px;max-width:34em;min-height:0}.note:empty{display:none}
+.note{margin-top:18px;max-width:34em;min-height:0}.note:empty{display:none}.lin a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
 .scene{position:relative;margin-top:clamp(44px,6vw,76px);padding-bottom:0}
 .scene:before{content:"";position:absolute;left:-50vw;right:-50vw;bottom:0;height:36%;background:#fff}
 .win{position:relative;width:84%;border-radius:14px;box-shadow:0 34px 80px rgba(4,14,70,.36)}
