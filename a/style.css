@@ -71,7 +71,7 @@ fieldset{border:0;padding:0;margin-bottom:28px}legend{font-weight:650;padding:0;
 
 footer{background:var(--deep);color:#fff;padding-block:56px}
 footer .in{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:flex-start}footer .logo{width:148px}footer p{max-width:26em;margin-top:18px;font-size:1rem}
-footer ul{list-style:none;padding:0;columns:2;column-gap:48px;margin-left:auto}footer li{padding:5px 0;break-inside:avoid}
+footer ul{list-style:none;padding:0;margin-left:auto}footer .soc{columns:2;column-gap:48px;margin-left:0}footer li{padding:5px 0;break-inside:avoid}
 
 @media(max-width:860px){
  .top{flex-wrap:wrap;gap:14px}.top nav{display:none}.lg a{padding:6px 8px}
