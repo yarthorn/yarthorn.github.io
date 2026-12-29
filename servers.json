@@ -1,0 +1,10 @@
+{
+  "servers": [
+    { "address": "yax.im" },
+    { "address": "jabber.fr" },
+    { "address": "xmpp.earth" },
+    { "address": "magicbroccoli.de" },
+    { "address": "jabjab.de" },
+    { "address": "hookipa.net" }
+  ]
+}
